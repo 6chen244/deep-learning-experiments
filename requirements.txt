@@ -1,0 +1,7 @@
+# 通用依赖（两个实验共用）
+# 实测环境：Python 3.10 ~ 3.13 + PyTorch CPU 版，无需 GPU
+torch>=2.0
+torchvision>=0.15
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7

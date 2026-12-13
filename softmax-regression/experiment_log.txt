@@ -1,0 +1,46 @@
+epoch  1 | loss 0.7862 | train acc 0.749 | test acc 0.792 | time 2.8s
+epoch  2 | loss 0.5705 | train acc 0.812 | test acc 0.807 | time 2.9s
+epoch  3 | loss 0.5254 | train acc 0.826 | test acc 0.818 | time 2.9s
+epoch  4 | loss 0.5017 | train acc 0.832 | test acc 0.825 | time 2.8s
+epoch  5 | loss 0.4846 | train acc 0.838 | test acc 0.829 | time 2.9s
+epoch  6 | loss 0.4733 | train acc 0.841 | test acc 0.829 | time 2.8s
+epoch  7 | loss 0.4663 | train acc 0.843 | test acc 0.830 | time 2.8s
+epoch  8 | loss 0.4581 | train acc 0.845 | test acc 0.826 | time 2.8s
+epoch  9 | loss 0.4532 | train acc 0.846 | test acc 0.832 | time 2.8s
+epoch 10 | loss 0.4479 | train acc 0.848 | test acc 0.831 | time 2.9s
+总训练耗时 28.5s，最终测试准确率 0.831
+已保存曲线图：figures/softmax_scratch_curve.png
+=====TASK2=====
+=== A. 不同 batch_size 的单轮遍历耗时（num_workers=0）===
+batch_size=    1 | batches= 60000 | 耗时   3.628s | 每样本 0.0605ms
+batch_size=   16 | batches=  3750 | 耗时   1.955s | 每样本 0.0326ms
+batch_size=   64 | batches=   938 | 耗时   1.854s | 每样本 0.0309ms
+batch_size=  256 | batches=   235 | 耗时   1.749s | 每样本 0.0291ms
+batch_size= 1024 | batches=    59 | 耗时   1.739s | 每样本 0.0290ms
+batch_size= 4096 | batches=    15 | 耗时   1.784s | 每样本 0.0297ms
+
+=== B. 不同 num_workers 的单轮遍历耗时（batch_size=256）===
+num_workers=0 | 耗时   1.782s
+num_workers=2 | 耗时   6.477s
+num_workers=4 | 耗时   6.270s
+
+已保存曲线图：figures/data_loading_perf.png
+=====TASK3=====
+device = cpu
+
+=== 实验一：batch_size 影响 ===
+batch_size=   64 | 最终测试acc=0.837 | 耗时 30.7s
+batch_size=  256 | 最终测试acc=0.834 | 耗时 27.2s
+batch_size= 1024 | 最终测试acc=0.815 | 耗时 26.5s
+
+=== 实验二：epoch 影响 ===
+epoch=  5 | 最终测试acc=0.825 | 耗时 13.7s
+epoch= 10 | 最终测试acc=0.829 | 耗时 27.4s
+epoch= 20 | 最终测试acc=0.839 | 耗时 55.0s
+
+=== 实验三：学习率影响 ===
+lr= 0.01 | 最终测试acc=0.796 | 耗时 28.0s
+lr= 0.10 | 最终测试acc=0.830 | 耗时 28.6s
+lr= 0.50 | 最终测试acc=0.806 | 耗时 28.1s
+
+已保存曲线图：figures/pytorch_bs.png, pytorch_epoch.png, pytorch_lr.png

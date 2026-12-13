@@ -1,0 +1,27 @@
+# 数据集：Fashion-MNIST 首次运行由 torchvision 自动下载，体积约 84MB，不纳入版本管理
+data/
+**/data/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# 实验报告：含个人姓名与学号，默认不公开；如需公开可删除下面两行
+*.docx
+*.pdf
+
+# 本地简历素材与工具目录
+简历项目经历.md
+.workbuddy/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
